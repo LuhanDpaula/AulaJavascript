@@ -12,18 +12,34 @@
     <h1>Formulário</h1>
     <form action="#">
 
-        <label for="faculdade">Faculdade:</label>
-        <input type="text" name="faculdade" value="fatec Jaú" id="faculdade">
-
-        <label for="nome">Digite seu nome</label>
+        <label for="faculdade">Faculdade:</label> <br>
+        <input type="text" name="faculdade" value="fatec Jaú" id="faculdade"
+        minlength="3" maxlength="50" required>
         <br>
+
+        <label for="nome">Digite seu nome</label> <br>
         <input type="text" name="nome" id="nome" placeholder="Digite aqui">
         <br>
+
+        <label for="nascimento">ano de nascimento</label> <br>
+        <input type="number" name="nascimento" id="nascimento"
+        min="0" max="2025">
+        <br>
+
+        <label for="cor">escolha uma cor</label> <br>
+        <input type="color" name="cor" id="cor">
+        <br>
+
         <input type="submit" value="Enviar o form">
       
         <button type="submit">envia o form tbm</button>
         <button type="reset">limpar</button>
     </form>
+
+
+    <button type="button" onclick="calcularIdade()">Calcular idade</button>
+
+    <button type="button" onclick="trocarCorPagina()">Trocar cor da pagina</button>
 
     <script src="/js/script.js"></script>
 </body>
