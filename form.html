@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    
+    <h1>Formulário</h1>
+    <form action="#">
+
+        <label for="faculdade">Faculdade:</label> <br>
+        <input type="text" name="faculdade" value="fatec Jaú" id="faculdade"
+        minlength="3" maxlength="50" required>
+        <br>
+
+        <label for="nome">Digite seu nome</label> <br>
+        <input type="text" name="nome" id="nome" placeholder="Digite aqui">
+        <br>
+
+        <label for="nascimento">ano de nascimento</label> <br>
+        <input type="number" name="nascimento" id="nascimento"
+        min="0" max="2025">
+        <br>
+
+        <label for="cor">escolha uma cor</label> <br>
+        <input type="color" name="cor" id="cor">
+        <br>
+
+        <input type="submit" value="Enviar o form">
+      
+        <button type="submit">envia o form tbm</button>
+        <button type="reset">limpar</button>
+        <br>
+        
+     
+    </form>
+
+    <!--colocar os buttons dentro do form-->
+    <button type="button" onclick="calcularIdade()">Calcular idade</button>
+
+    <button type="button" onclick="trocarCorPagina()">Trocar cor da pagina</button>
+    <!--colocar os buttons dentro do form-->
+
+    <p class="aula" id="resultado"></p>
+
+
+    <script src="/js/script.js"></script>
+</body>
+</html>

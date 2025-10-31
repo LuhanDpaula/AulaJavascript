@@ -46,6 +46,7 @@ let nome = document.getElementById('nome');
 let faculdade = document.getElementById('faculdade');
 let nascimento = document.getElementById('nascimento');
 let cor = document.getElementById('cor');
+let resultado = document.getElementById('resultado');
 
 
 /**
@@ -58,11 +59,15 @@ let cor = document.getElementById('cor');
  * 
  */
 
-document.title ="troquei o titulo da página com JS!";
+document.title ="Forms";
+
+console.error(resultado.innerHTML);
 
 function calcularIdade(){
     let idade = ano- nascimento.value;
-    console.log(`você nasceu em ${nascimento.value}, estamos em ${ano} então você tem ${idade}!`);
+    let textoResultado = `você nasceu em <b>${nascimento.value}</b>, estamos em ${ano} então você tem ${idade}!`
+    console.log(textoResultado);
+    resultado.innerHTML = textoResultado
 }
 
 function trocarCorPagina(){
